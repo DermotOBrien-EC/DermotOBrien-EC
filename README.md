@@ -4,7 +4,7 @@ Data scientist and AI/NLP specialist with a PhD in particle physics (University 
 
 ## What I work on
 
-- **LLMs and agentic AI:** practical LLM workflows, multi-provider evaluation, and autonomous research pipelines with explicit verification layers (including extending the JRC / ETH Zurich Agentic Reproducibility Assessment framework outside employment).
+- **LLMs and agentic AI:** practical LLM workflows, multi-provider evaluation, and autonomous research pipelines with explicit verification layers.
 - **Machine learning and forecasting:** end-to-end ML solutions in Python (pandas, scikit-learn, PyTorch, TensorFlow, gradient boosting, time-series models, and fine-tuned transformers), including forecasting the EU vehicle fleet's transition to net-zero emission powertrains.
 - **Natural language processing:** applied NLP since 2018 (National Crime Agency, DG FISMA, EY), including transfer learning with BERT and ELMo, multilingual regulatory taxonomies, topic modelling, and sentiment analysis.
 - **Distributed-ledger systems and data integrity:** designed and performance-simulated a containerised (Docker, Kubernetes) privacy-centric network for vehicle identity and emissions monitoring (Blockchain for Transport, BC4T), and contributed cryptography and hash-function analysis to Euro 7 regulatory work.
