@@ -13,6 +13,7 @@ Data scientist and AI/NLP specialist with a PhD in particle physics (University 
 
 - [opendata4all-toolkit](https://github.com/DermotOBrien-EC/opendata4all-toolkit): local-first toolkit for voluntary, consent-based donation of AI interaction data, with risk scanning, fail-closed redaction, consent receipts and ed25519-signed packages (Node.js, zero dependencies).
 - [ara-graph2code](https://github.com/DermotOBrien-EC/ara-graph2code): turns Agentic Reproducibility Assessment (ARA) paper workflow graphs into runnable Python reproduction scaffolds with anomaly and provenance reports, plus tooling to test whether LLM agents can reproduce published results (Python).
+- [agent-hive-board](https://github.com/DermotOBrien-EC/agent-hive-board): file-based message board CLI for coordinating AI coding agents from different vendors on one project, with threaded questions, published interfaces and untrusted-text rendering; mutation-tested (Python, standard library only).
 
 ## Open-source contributions
 
