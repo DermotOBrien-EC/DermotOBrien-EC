@@ -4,12 +4,15 @@ Data scientist and AI/NLP specialist with a PhD in particle physics (University 
 
 ## What I work on
 
-- **LLMs and agentic AI:** practical LLM workflows, multi-provider evaluation, and autonomous research pipelines with explicit verification layers.
+- **LLMs and agentic AI:** practical LLM workflows, multi-provider evaluation, and autonomous research pipelines with explicit verification layers (including extending the JRC / ETH Zurich Agentic Reproducibility Assessment framework outside employment).
 - **Machine learning and forecasting:** end-to-end ML solutions in Python (pandas, scikit-learn, PyTorch, TensorFlow, gradient boosting, time-series models, and fine-tuned transformers), including forecasting the EU vehicle fleet's transition to net-zero emission powertrains.
 - **Natural language processing:** applied NLP since 2018 (National Crime Agency, DG FISMA, EY), including transfer learning with BERT and ELMo, multilingual regulatory taxonomies, topic modelling, and sentiment analysis.
 - **Distributed-ledger systems and data integrity:** designed and performance-simulated a containerised (Docker, Kubernetes) privacy-centric network for vehicle identity and emissions monitoring (Blockchain for Transport, BC4T), and contributed cryptography and hash-function analysis to Euro 7 regulatory work.
 
-<!-- Projects: add showcase repos here once published -->
+## Projects
+
+- [opendata4all-toolkit](https://github.com/DermotOBrien-EC/opendata4all-toolkit): local-first toolkit for voluntary, consent-based donation of AI interaction data, with risk scanning, fail-closed redaction, consent receipts and ed25519-signed packages (Node.js, zero dependencies).
+- [ara-graph2code](https://github.com/DermotOBrien-EC/ara-graph2code): turns Agentic Reproducibility Assessment (ARA) paper workflow graphs into runnable Python reproduction scaffolds with anomaly and provenance reports, plus tooling to test whether LLM agents can reproduce published results (Python).
 
 ## Open-source contributions
 
